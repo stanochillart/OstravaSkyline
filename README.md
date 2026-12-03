@@ -20,4 +20,6 @@ Play alone, with friends, or with children. All at once, or a little at a time.
 
 **[Download OstravaSkyline](https://github.com/stanochillart/OstravaSkyline/releases/download/v1.0/OstravaSkyline-1.0.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

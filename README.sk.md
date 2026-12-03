@@ -20,4 +20,6 @@ Hraj sám, s priateľmi alebo s deťmi, naraz alebo postupne.
 
 **[Stiahnuť OstravaSkyline](https://github.com/stanochillart/OstravaSkyline/releases/download/v1.0/OstravaSkyline-1.0.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
